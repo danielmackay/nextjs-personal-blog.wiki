@@ -1,7 +1,6 @@
-# Backend domains
+# Backend domain
 
-- https://nextjs-personal-blog-two.vercel.app/
-- https://nextjs-personal-blog-danielmackay.vercel.app/
+- https://beta.dandoescode.com/
 
 # Advantages over Gatsby Blog
 
