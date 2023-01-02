@@ -11,3 +11,4 @@
 - copy & paste code snippets
 - pagination
 - improved social metadata
+- giscus comments (no adds and I own the data)
