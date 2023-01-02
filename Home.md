@@ -1,6 +1,6 @@
 # Backend domain
 
-- https://beta.dandoescode.com/
+- https://www.dandoescode.com/
 
 # Advantages over Gatsby Blog
 
